@@ -2,7 +2,7 @@
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
-public class AllLabs {
+public class ExceptionsExercise {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
 //        /*1. Write a Java program to print
